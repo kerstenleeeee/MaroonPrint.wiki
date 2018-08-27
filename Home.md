@@ -1,4 +1,4 @@
-MaroonPrint
+# MaroonPrint
 
 MaroonPrint is a web application that will allow students to view the "blueprint" of the buildings, specifically of Engineering buildings inside UP Diliman.
 
